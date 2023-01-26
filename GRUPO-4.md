@@ -1,3 +1,5 @@
+# Segundo bimestre
+## Área de Ciencias de la Computación (Trabajo Grupal)
 # Tipos (versiones) sistemas operativos de teléfonos móviles
 ## Grupo 4 (Oliver Saraguro - Carlos Mejia)
 
